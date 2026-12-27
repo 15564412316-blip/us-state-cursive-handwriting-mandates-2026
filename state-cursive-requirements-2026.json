@@ -1,12 +1,21 @@
 {
   "last_verified": "2026-12-26",
   "summary": {
-    "required_by_law": 20,
+    "required_by_law": 21,
     "state_standards": 8,
     "district_choice": 21,
-    "total_entries": 49
+    "total_entries": 50
   },
   "states": [
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "capital": "Montgomery",
+      "status": "law",
+      "grade_band": "Grades 2–3",
+      "reference": "Ala. Code § 16-40-10 (Lexi's Law)",
+      "note": "Requires public elementary schools to teach cursive proficiency before students leave grade 3."
+    },
     {
       "code": "AK",
       "name": "Alaska",
@@ -21,7 +30,7 @@
       "name": "Arizona",
       "capital": "Phoenix",
       "status": "standards",
-      "grade_band": "Grades 2\u20135",
+      "grade_band": "Grades 2–5",
       "reference": "Arizona ELA Standards",
       "note": "State English Language Arts standards expect students to read and write legible cursive across upper elementary grades."
     },
@@ -31,7 +40,7 @@
       "capital": "Little Rock",
       "status": "law",
       "grade_band": "By Grade 3",
-      "reference": "Ark. Code Ann. \u00a7 6-16-149",
+      "reference": "Ark. Code Ann. § 6-16-149",
       "note": "Mandates cursive writing instruction in public elementary schools prior to the end of grade 3."
     },
     {
@@ -39,9 +48,9 @@
       "name": "California",
       "capital": "Sacramento",
       "status": "law",
-      "grade_band": "Grades 1\u20136",
+      "grade_band": "Grades 1–6",
       "reference": "Cal. AB 446 (Effective Jan 2024)",
-      "note": "Requires public schools to include cursive instruction in grades 1 through 6, focusing on legible joins in grades 3\u20134."
+      "note": "Requires public schools to include cursive instruction in grades 1 through 6, focusing on legible joins in grades 3–4."
     },
     {
       "code": "CO",
@@ -75,7 +84,7 @@
       "name": "Florida",
       "capital": "Tallahassee",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Florida Statutes & ELA Mandate",
       "note": "Directs public elementary schools to teach cursive writing so students achieve legible script by grade 5."
     },
@@ -84,7 +93,7 @@
       "name": "Georgia",
       "capital": "Atlanta",
       "status": "standards",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Georgia ELA Standards",
       "note": "Cursive legibility and reading benchmarks are built into statewide elementary ELA academic standards."
     },
@@ -102,7 +111,7 @@
       "name": "Idaho",
       "capital": "Boise",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Idaho Senate Bill 1044",
       "note": "Requires public schools to begin cursive instruction by grade 3 with proficiency targets by grade 5."
     },
@@ -111,7 +120,7 @@
       "name": "Illinois",
       "capital": "Springfield",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Illinois School Code Mandate",
       "note": "Requires public elementary schools to offer at least one unit of cursive writing instruction prior to grade 5."
     },
@@ -120,7 +129,7 @@
       "name": "Indiana",
       "capital": "Indianapolis",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Indiana Code Elementary Mandate",
       "note": "State law directs public and accredited elementary schools to teach students to read and write cursive."
     },
@@ -138,7 +147,7 @@
       "name": "Kansas",
       "capital": "Topeka",
       "status": "standards",
-      "grade_band": "Grades 2\u20135",
+      "grade_band": "Grades 2–5",
       "reference": "Kansas ELA Standards Guidance",
       "note": "State literacy standards recommend cursive fluency and comprehension benchmarks while allowing local pacing."
     },
@@ -156,7 +165,7 @@
       "name": "Louisiana",
       "capital": "Baton Rouge",
       "status": "law",
-      "grade_band": "Grades 3\u201312",
+      "grade_band": "Grades 3–12",
       "reference": "Louisiana Statute & BESE Policy",
       "note": "Requires cursive instruction starting in grade 3 with continued reinforcement across upper grades."
     },
@@ -183,7 +192,7 @@
       "name": "Massachusetts",
       "capital": "Boston",
       "status": "standards",
-      "grade_band": "Grades 2\u20135",
+      "grade_band": "Grades 2–5",
       "reference": "MA Curriculum Frameworks (ELA)",
       "note": "Frameworks require legible print or cursive fluency across upper elementary writing standards."
     },
@@ -210,7 +219,7 @@
       "name": "Mississippi",
       "capital": "Jackson",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Mississippi Statute & ELA Mandate",
       "note": "Requires instruction in cursive writing so elementary students can produce and read connected script."
     },
@@ -219,7 +228,7 @@
       "name": "Missouri",
       "capital": "Jefferson City",
       "status": "standards",
-      "grade_band": "Grades 2\u20133",
+      "grade_band": "Grades 2–3",
       "reference": "Missouri Learning Standards (ELA)",
       "note": "Missouri embeds cursive formation and reading expectations directly inside state ELA standards."
     },
@@ -264,9 +273,9 @@
       "name": "New Jersey",
       "capital": "Trenton",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
-      "reference": "P.L. 2025, c.284 (S1783 \u00b7 2026\u201327)",
-      "note": "Signed in January 2026, requiring cursive instruction in grades 3\u20135 starting in the 2026\u201327 school year."
+      "grade_band": "Grades 3–5",
+      "reference": "P.L. 2025, c.284 (S1783 · 2026–27)",
+      "note": "Signed in January 2026, requiring cursive instruction in grades 3–5 starting in the 2026–27 school year."
     },
     {
       "code": "NM",
@@ -309,16 +318,16 @@
       "name": "Ohio",
       "capital": "Columbus",
       "status": "law",
-      "grade_band": "Grades K\u20135",
-      "reference": "ORC \u00a7 3301.0728 (Model Curriculum)",
-      "note": "State law directs Ohio to embed handwriting and cursive guidance in its K\u20135 model curriculum."
+      "grade_band": "Grades K–5",
+      "reference": "ORC § 3301.0728 (Model Curriculum)",
+      "note": "State law directs Ohio to embed handwriting and cursive guidance in its K–5 model curriculum."
     },
     {
       "code": "OK",
       "name": "Oklahoma",
       "capital": "Oklahoma City",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "Oklahoma Cursive Mandate",
       "note": "Requires public elementary schools to teach students to read and write cursive fluently by grade 5."
     },
@@ -336,7 +345,7 @@
       "name": "Pennsylvania",
       "capital": "Harrisburg",
       "status": "law",
-      "grade_band": "Grades 2\u20133",
+      "grade_band": "Grades 2–3",
       "reference": "Act 2 of 2026 (HB 17)",
       "note": "Signed in February 2026, restoring cursive instruction across Pennsylvania elementary schools."
     },
@@ -372,7 +381,7 @@
       "name": "Tennessee",
       "capital": "Nashville",
       "status": "law",
-      "grade_band": "Grades 2\u20134",
+      "grade_band": "Grades 2–4",
       "reference": "Tennessee Cursive Instruction Law",
       "note": "Mandates cursive writing instruction inside elementary English Language Arts programming."
     },
@@ -381,9 +390,9 @@
       "name": "Texas",
       "capital": "Austin",
       "status": "standards",
-      "grade_band": "Grades 2\u20135",
+      "grade_band": "Grades 2–5",
       "reference": "Texas TEKS (ELA Standards)",
-      "note": "Students learn cursive letters in grade 2, words in grade 3, and complete legible assignments in grades 4\u20135."
+      "note": "Students learn cursive letters in grade 2, words in grade 3, and complete legible assignments in grades 4–5."
     },
     {
       "code": "UT",
@@ -408,7 +417,7 @@
       "name": "Virginia",
       "capital": "Richmond",
       "status": "standards",
-      "grade_band": "Grades 2\u20134",
+      "grade_band": "Grades 2–4",
       "reference": "Virginia Standards of Learning (ELA)",
       "note": "Virginia includes handwriting expectations in English SOL frameworks with flexible local pacing."
     },
@@ -426,7 +435,7 @@
       "name": "West Virginia",
       "capital": "Charleston",
       "status": "law",
-      "grade_band": "Grades 3\u20135",
+      "grade_band": "Grades 3–5",
       "reference": "West Virginia Cursive Mandate",
       "note": "State law and board policy mandate elementary cursive handwriting instruction before middle school."
     },

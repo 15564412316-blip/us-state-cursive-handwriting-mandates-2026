@@ -1,6 +1,6 @@
 # US State Cursive Handwriting Mandates Dataset (2026)
 
-> **Quick Answer:** As of 2026, **20 U.S. states require cursive writing by state law** and **8 embed cursive expectations in statewide academic standards** (28 states with statewide requirements total), while **21 leave instruction to local school districts**. Notable 2026 statutory additions include New Jersey (P.L. 2025, c.284 / S1783) and Pennsylvania (Act 2 of 2026 / HB 17).
+> **Quick Answer:** As of 2026, **21 U.S. states require cursive writing by state law** and **8 embed cursive expectations in statewide academic standards** (29 states with statewide requirements total), while **21 leave instruction to local school districts**. Notable 2026 statutory additions include New Jersey (P.L. 2025, c.284 / S1783) and Pennsylvania (Act 2 of 2026 / HB 17).
 >
 > *Last verified: 2026-12 | Independent educational reference dataset. Confirm local curriculum rules with your state Department of Education.*
 
@@ -10,7 +10,7 @@ Full 50-state machine-readable JSON dataset: [`state-cursive-requirements-2026.j
 
 | Policy Classification | State Count | Meaning | Notable Examples |
 |---|---:|---|---|
-| **Required by Law** | 20 | Active state legislation mandates public school cursive instruction | California (AB 446), Alabama (Lexi's Law), New Jersey (S1783, 2026), Pennsylvania (HB 17, 2026) |
+| **Required by Law** | 21 | Active state legislation mandates public school cursive instruction | California (AB 446), Alabama (Lexi's Law), New Jersey (S1783, 2026), Pennsylvania (HB 17, 2026) |
 | **State Standards** | 8 | State Board of Education ELA frameworks require cursive milestones | Texas (TEKS Grades 2–5), Arizona ELA, Georgia ELA |
 | **District Choice** | 21 | No statewide mandate; local school boards choose curriculum | Colorado, Connecticut, Hawaii, Alaska |
 
