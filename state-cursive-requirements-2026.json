@@ -1,0 +1,453 @@
+{
+  "last_verified": "2026-12-26",
+  "summary": {
+    "required_by_law": 20,
+    "state_standards": 8,
+    "district_choice": 21,
+    "total_entries": 49
+  },
+  "states": [
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "capital": "Juneau",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "No statewide cursive statute; individual school districts decide whether and when to teach script."
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "capital": "Phoenix",
+      "status": "standards",
+      "grade_band": "Grades 2\u20135",
+      "reference": "Arizona ELA Standards",
+      "note": "State English Language Arts standards expect students to read and write legible cursive across upper elementary grades."
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "capital": "Little Rock",
+      "status": "law",
+      "grade_band": "By Grade 3",
+      "reference": "Ark. Code Ann. \u00a7 6-16-149",
+      "note": "Mandates cursive writing instruction in public elementary schools prior to the end of grade 3."
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "capital": "Sacramento",
+      "status": "law",
+      "grade_band": "Grades 1\u20136",
+      "reference": "Cal. AB 446 (Effective Jan 2024)",
+      "note": "Requires public schools to include cursive instruction in grades 1 through 6, focusing on legible joins in grades 3\u20134."
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "capital": "Denver",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "State standards leave handwriting style selection to local districts and charter networks."
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "capital": "Hartford",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Connecticut has no statewide mandate; districts choose their own elementary penmanship curriculum."
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "capital": "Dover",
+      "status": "law",
+      "grade_band": "By Grade 3",
+      "reference": "State Statute & DOE Regulations",
+      "note": "Requires public schools to teach cursive handwriting during the early elementary grades."
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "capital": "Tallahassee",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Florida Statutes & ELA Mandate",
+      "note": "Directs public elementary schools to teach cursive writing so students achieve legible script by grade 5."
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "capital": "Atlanta",
+      "status": "standards",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Georgia ELA Standards",
+      "note": "Cursive legibility and reading benchmarks are built into statewide elementary ELA academic standards."
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "capital": "Honolulu",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Hawaii sets no statewide cursive law; individual complex areas and schools decide instruction."
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "capital": "Boise",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Idaho Senate Bill 1044",
+      "note": "Requires public schools to begin cursive instruction by grade 3 with proficiency targets by grade 5."
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "capital": "Springfield",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Illinois School Code Mandate",
+      "note": "Requires public elementary schools to offer at least one unit of cursive writing instruction prior to grade 5."
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "capital": "Indianapolis",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Indiana Code Elementary Mandate",
+      "note": "State law directs public and accredited elementary schools to teach students to read and write cursive."
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "capital": "Des Moines",
+      "status": "standards",
+      "grade_band": "Grade 3+",
+      "reference": "Iowa State Board Expectations",
+      "note": "Iowa integrates cursive instruction through State Board of Education literacy expectations rather than a standalone statute."
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "capital": "Topeka",
+      "status": "standards",
+      "grade_band": "Grades 2\u20135",
+      "reference": "Kansas ELA Standards Guidance",
+      "note": "State literacy standards recommend cursive fluency and comprehension benchmarks while allowing local pacing."
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "capital": "Frankfort",
+      "status": "law",
+      "grade_band": "By Grade 5",
+      "reference": "Kentucky Cursive Instruction Statute",
+      "note": "Mandates public schools to provide cursive handwriting instruction before students finish grade 5."
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "capital": "Baton Rouge",
+      "status": "law",
+      "grade_band": "Grades 3\u201312",
+      "reference": "Louisiana Statute & BESE Policy",
+      "note": "Requires cursive instruction starting in grade 3 with continued reinforcement across upper grades."
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "capital": "Augusta",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Prior cursive bills did not pass statewide; local Maine school units set their own policies."
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "capital": "Annapolis",
+      "status": "law",
+      "grade_band": "By Grade 5",
+      "reference": "Maryland Cursive Handwriting Law",
+      "note": "Requires public elementary schools to teach cursive handwriting leading to legibility by the end of grade 5."
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "capital": "Boston",
+      "status": "standards",
+      "grade_band": "Grades 2\u20135",
+      "reference": "MA Curriculum Frameworks (ELA)",
+      "note": "Frameworks require legible print or cursive fluency across upper elementary writing standards."
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "capital": "Lansing",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Legislative proposals have been reviewed, yet cursive remains a local school district decision."
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "capital": "Saint Paul",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "No state mandate requires cursive writing; district curriculum teams decide grade-level instruction."
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "capital": "Jackson",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Mississippi Statute & ELA Mandate",
+      "note": "Requires instruction in cursive writing so elementary students can produce and read connected script."
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "capital": "Jefferson City",
+      "status": "standards",
+      "grade_band": "Grades 2\u20133",
+      "reference": "Missouri Learning Standards (ELA)",
+      "note": "Missouri embeds cursive formation and reading expectations directly inside state ELA standards."
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "capital": "Helena",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Local Montana boards of trustees determine elementary penmanship and cursive instruction."
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "capital": "Lincoln",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Nebraska preserves local control over handwriting curricula without a statewide cursive law."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "capital": "Carson City",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Individual county school districts decide whether cursive is taught in elementary classrooms."
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "capital": "Concord",
+      "status": "law",
+      "grade_band": "By Grade 5",
+      "reference": "RSA 189:11-a (HB 170)",
+      "note": "Requires public and charter schools to teach cursive writing by the end of grade 5."
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "capital": "Trenton",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "P.L. 2025, c.284 (S1783 \u00b7 2026\u201327)",
+      "note": "Signed in January 2026, requiring cursive instruction in grades 3\u20135 starting in the 2026\u201327 school year."
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "capital": "Santa Fe",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "No state statute mandates cursive; school districts choose their own handwriting progression."
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "capital": "Albany",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Statewide bills have been introduced, but no universal New York cursive mandate is enacted yet."
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "capital": "Raleigh",
+      "status": "law",
+      "grade_band": "By Grade 5",
+      "reference": "NC Back to Basics Cursive Law",
+      "note": "One of the earliest modern mandates, requiring legible cursive writing instruction by the end of grade 5."
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "capital": "Bismarck",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Local school boards determine whether cursive is included alongside print and keyboarding."
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "capital": "Columbus",
+      "status": "law",
+      "grade_band": "Grades K\u20135",
+      "reference": "ORC \u00a7 3301.0728 (Model Curriculum)",
+      "note": "State law directs Ohio to embed handwriting and cursive guidance in its K\u20135 model curriculum."
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "capital": "Oklahoma City",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "Oklahoma Cursive Mandate",
+      "note": "Requires public elementary schools to teach students to read and write cursive fluently by grade 5."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "capital": "Salem",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Oregon has no statewide cursive statute; school districts set classroom handwriting priorities."
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "capital": "Harrisburg",
+      "status": "law",
+      "grade_band": "Grades 2\u20133",
+      "reference": "Act 2 of 2026 (HB 17)",
+      "note": "Signed in February 2026, restoring cursive instruction across Pennsylvania elementary schools."
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "capital": "Providence",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Rhode Island leaves handwriting instruction methodology to individual municipal districts."
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "capital": "Columbia",
+      "status": "law",
+      "grade_band": "By Grade 5",
+      "reference": "South Carolina Cursive Law",
+      "note": "Requires public schools to teach cursive so students read and write legible documents by grade 5."
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "capital": "Pierre",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "No state mandate governs cursive; local South Dakota districts decide grade-level timing."
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "capital": "Nashville",
+      "status": "law",
+      "grade_band": "Grades 2\u20134",
+      "reference": "Tennessee Cursive Instruction Law",
+      "note": "Mandates cursive writing instruction inside elementary English Language Arts programming."
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "capital": "Austin",
+      "status": "standards",
+      "grade_band": "Grades 2\u20135",
+      "reference": "Texas TEKS (ELA Standards)",
+      "note": "Students learn cursive letters in grade 2, words in grade 3, and complete legible assignments in grades 4\u20135."
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "capital": "Salt Lake City",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Utah districts and charter schools determine whether to teach cursive alongside print and typing."
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "capital": "Montpelier",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Supervisory unions across Vermont set local elementary writing and penmanship standards."
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "capital": "Richmond",
+      "status": "standards",
+      "grade_band": "Grades 2\u20134",
+      "reference": "Virginia Standards of Learning (ELA)",
+      "note": "Virginia includes handwriting expectations in English SOL frameworks with flexible local pacing."
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "capital": "Olympia",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Washington leaves cursive teaching decisions to local districts and individual elementary schools."
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "capital": "Charleston",
+      "status": "law",
+      "grade_band": "Grades 3\u20135",
+      "reference": "West Virginia Cursive Mandate",
+      "note": "State law and board policy mandate elementary cursive handwriting instruction before middle school."
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "capital": "Madison",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Local school boards choose whether cursive instruction is included in elementary ELA blocks."
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "capital": "Cheyenne",
+      "status": "district",
+      "grade_band": "District option",
+      "reference": "Local District Authority",
+      "note": "Wyoming defers cursive writing instruction decisions entirely to local county school districts."
+    }
+  ],
+  "interactive_map_and_pdf_generator": "https://copycursive.com/guides/states-that-require-cursive-writing/"
+}
